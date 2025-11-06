@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&family=Space+Grotesk:wght@300..700&display=swap');
+:root {
+  --light-color: #fff;
+  --dark-color: #111;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.dark {
+  --light-color: #000;
+  --dark-color: #fff;
+}
+body {
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--light-color);
+  line-height: 1.5;
+  transition: background 0.15s ease-in-out;
+}
+
+ul {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+  color: var(--dark-color);
+}
+
+.container {
+  max-width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+.container-sm {
+  max-width: 800px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.navbr {
+  padding: 30px;
+}
+
+.me ul {
+  display: flex;
+}
+
+.navbr ul li a {
+  padding: 10px 20px;
+  display: block;
+  font-weight: 600;
+}
+.btn {
+  padding: 10px 30px;
+  background-color: var(--dark-color);
+  color: var(--light-color);
+  border-radius: 10px;
+  transition: box-shadow 0.15s ease-in-out;
+}
+.btn:hover {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.navbr .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+}
+
+.hero img {
+  width: 500px;
+  margin: 50px;
+}
+
+.logo {
+  width: 100px;
+}
+.hero {
+  margin-bottom: 50px;
+}
+
+.hero .hero-content {
+  width: 70%;
+}
+
+.hro-heading {
+  font-size: 3rem;
+  font-weight: 600;
+  color: var(--dark-color);
+  line-height: 1.5;
+  margin: 40px 0 20px;
+}
+
+.hero-text {
+  width: 70%;
+  margin-bottom: 20px;
+  color: var(--dark-color);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.icon {
+  border: 0;
+  outline: 0;
+  padding: 10px;
+  font-size: 2rem;
+  color: var(--dark-color);
+  background-color: var(--light-color);
+  display: none;
+}
+
+@media screen and (max-width: 540px) {
+  .me {
+    display: none;
+  }
+  .icon {
+    display: block;
+  }
+  .container {
+    max-width: 1000px;
+    padding: 0 10px;
+  }
+  .flex {
+    grid-template-columns: 1fr;
+    justify-content: center;
+    align-items: center;
+  }
+}
